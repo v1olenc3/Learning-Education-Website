@@ -1,8 +1,3 @@
-/* ==========================================================
-   Live and Learn Consultancy — landing page
-   Fonts: Noto Sans (400 / 500 / 600 / 700)
-   Breakpoints: mobile < 640, tablet 640–1023, desktop ≥ 1024
-   ========================================================== */
 
 :root {
   --dark: #2b3847;
@@ -29,11 +24,10 @@
   --font: "Noto Sans", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
 
   --pad: clamp(20px, 4vw, 48px);
-  --radius: 4px;
+  --radius: 3px;
   --shadow: 0 4px 24px rgba(43, 56, 71, 0.1);
 }
 
-/* ---------- Reset / base ---------- */
 *,
 *::before,
 *::after { box-sizing: border-box; }
@@ -89,7 +83,6 @@ a:hover { text-decoration: underline; }
 
 .icon { width: 1.25em; height: 1.25em; flex: none; }
 
-/* ---------- Typography ---------- */
 h1 {
   font-size: clamp(2.25rem, 1.2rem + 3.4vw, 4rem); /* Heading 1 — 4rem */
   line-height: 1.2;
@@ -118,7 +111,6 @@ h3 { font-weight: 500; }
 }
 .eyebrow--brand { color: var(--brand); }
 
-/* ---------- Buttons ---------- */
 .btn-row { display: flex; flex-wrap: wrap; gap: 16px; }
 
 .btn {
@@ -129,7 +121,7 @@ h3 { font-weight: 500; }
   min-height: 52px;
   padding: 10px 24px;
   border: 1px solid transparent;
-  border-radius: var(--radius);
+  border-radius: 8px;
   font: 600 0.9375rem/1.2 var(--font);
   text-align: center;
   cursor: pointer;
@@ -166,7 +158,6 @@ h3 { font-weight: 500; }
 
 .center-btn { display: flex; justify-content: center; margin-top: 40px; }
 
-/* ---------- Header ---------- */
 .site-header { position: relative; z-index: 20; background: #fff; box-shadow: 0 6px 24px rgba(43, 56, 71, 0.08); }
 
 .topbar { background: var(--dark); color: #fff; font-size: 0.8125rem; }
@@ -178,7 +169,7 @@ h3 { font-weight: 500; }
 }
 .topbar__rating { display: inline-flex; align-items: center; gap: 8px; }
 .topbar__phone { display: none; align-items: center; gap: 10px; font-size: 0.9375rem; }
-.topbar__phone .icon { width: 18px; height: 18px; }
+.topbar__phone-icon { display: block; width: 20px; height: 20px; flex: none; }
 
 .navbar__inner {
   position: relative;
@@ -191,7 +182,6 @@ h3 { font-weight: 500; }
 .logo { font-weight: 700; font-size: 1.125rem; color: #000; }
 .logo:hover { text-decoration: none; }
 
-/* burger */
 .nav-toggle {
   width: 44px;
   height: 44px;
@@ -215,7 +205,6 @@ h3 { font-weight: 500; }
 .nav-toggle[aria-expanded="true"] .nav-toggle__bar:nth-child(2) { opacity: 0; }
 .nav-toggle[aria-expanded="true"] .nav-toggle__bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-/* mobile / tablet nav panel */
 .nav {
   display: none;
   position: absolute;
@@ -230,7 +219,6 @@ h3 { font-weight: 500; }
 .nav__list a { display: block; padding: 12px 0; font-weight: 500; border-bottom: 1px solid #eee; }
 .nav__cta { margin-top: 20px; width: 100%; }
 
-/* ---------- Hero & page glow ---------- */
 .page-glow {
   position: relative;
   background:
@@ -264,7 +252,6 @@ h3 { font-weight: 500; }
 .hero__text .lead { max-width: 34em; }
 .hero__media img { width: 100%; max-width: 739px; height: auto; }
 
-/* ---------- Welcome ---------- */
 .welcome { position: relative; padding: 32px 0 56px; }
 .welcome__text {
   max-width: 1100px;
@@ -273,7 +260,6 @@ h3 { font-weight: 500; }
   font-size: 0.9375rem;
 }
 
-/* ---------- On-site courses ---------- */
 .onsite { position: relative; padding: 24px 0 80px; }
 .onsite__inner { display: grid; gap: 40px; align-items: start; }
 .onsite__text { display: grid; gap: 20px; justify-items: start; align-content: start; }
@@ -296,7 +282,6 @@ h3 { font-weight: 500; }
 .course-list__more { display: flex; align-items: center; justify-content: center; padding: 8px; }
 .link-arrow--brand { color: var(--brand); }
 
-/* ---------- Public open courses ---------- */
 .public { background: var(--orange-100); padding: 56px 0; }
 .public__inner { display: grid; gap: 32px; align-items: center; }
 .public__img { width: 100%; max-width: 580px; height: auto; object-fit: cover; }
@@ -305,7 +290,6 @@ h3 { font-weight: 500; }
 .public__text .eyebrow { margin-bottom: -16px; }
 .public__text .btn { margin-top: 12px; }
 
-/* ---------- Services ---------- */
 .services { padding: 72px 0 80px; }
 .section-head { display: grid; justify-items: center; text-align: center; gap: 12px; margin-bottom: 48px; }
 .section-head .eyebrow { margin-bottom: 0; }
@@ -337,7 +321,6 @@ h3 { font-weight: 500; }
 .service-card h3 { font-size: 1.125rem; line-height: 1.35; }
 .service-card p { font-size: 0.875rem; flex: 1; margin-bottom: 12px; }
 
-/* ---------- Clients ---------- */
 .clients { background: var(--dark); color: #fff; overflow: hidden; padding: 56px 0; }
 .clients__inner { display: grid; gap: 40px; }
 .clients__text { display: grid; gap: 20px; justify-items: start; align-content: center; }
@@ -365,7 +348,6 @@ h3 { font-weight: 500; }
 .logo-grid img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
 .logo-grid__echo { display: none !important; }
 
-/* ---------- Blog ---------- */
 .blog { padding: 24px 0 72px; }
 .blog .section-head { margin-bottom: 40px; }
 
@@ -422,7 +404,6 @@ h3 { font-weight: 500; }
 .cta-box p { font-size: 0.9375rem; }
 .cta-box .btn { margin-top: 12px; }
 
-/* ---------- Footer ---------- */
 .site-footer { background: var(--dark); color: #fff; padding: 56px 0 32px; }
 
 .footer__grid { display: grid; gap: 40px; padding-bottom: 40px; }
@@ -463,9 +444,6 @@ h3 { font-weight: 500; }
 .footer__bottom p { display: flex; align-items: center; gap: 8px; }
 .footer__bottom .icon { width: 18px; height: 18px; }
 
-/* ==========================================================
-   Tablet ≥ 640px
-   ========================================================== */
 @media (min-width: 640px) {
   .course-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .course-list__more { grid-column: 1 / -1; }
@@ -488,11 +466,7 @@ h3 { font-weight: 500; }
   .footer__brand { grid-column: 1 / -1; max-width: 480px; }
 }
 
-/* ==========================================================
-   Desktop ≥ 1024px
-   ========================================================== */
 @media (min-width: 1024px) {
-  /* header */
   .topbar__inner { min-height: 50px; }
   .topbar__phone { display: inline-flex; }
   .topbar__rating { font-size: 0.8125rem; }
@@ -515,7 +489,6 @@ h3 { font-weight: 500; }
   .nav__list a { padding: 8px 0; border: 0; font-weight: 400; font-size: 0.9375rem; white-space: nowrap; }
   .nav__cta { width: auto; margin: 0; padding-inline: 20px; white-space: nowrap; }
 
-  /* hero */
   .hero { padding: 96px 0 120px; }
   .hero__inner {
     grid-template-columns: minmax(0, 580px) minmax(0, 740px);
@@ -526,7 +499,6 @@ h3 { font-weight: 500; }
 
   .welcome { padding: 56px 0 96px; }
 
-  /* on-site */
   .onsite { padding: 40px 0 120px; }
   .onsite__inner {
     grid-template-columns: minmax(0, 580px) minmax(0, 700px);
@@ -538,7 +510,6 @@ h3 { font-weight: 500; }
   .course-card { min-height: 116px; padding: 16px 20px 16px 16px; }
   .course-list__more { justify-content: flex-start; padding-left: 32px; }
 
-  /* public */
   .public { padding: 90px 0; }
   .public__inner {
     grid-template-columns: minmax(0, 580px) minmax(0, 720px);
@@ -546,14 +517,12 @@ h3 { font-weight: 500; }
     gap: 48px;
   }
 
-  /* services */
   .services { padding: 100px 0 120px; }
   .section-head { margin-bottom: 64px; }
   .service-list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
   .service-card { padding: 28px 24px; min-height: 340px; }
   .center-btn { margin-top: 56px; }
 
-  /* clients */
   .clients { padding: 0; }
   .clients__inner {
     grid-template-columns: minmax(0, 580px) minmax(0, 700px);
@@ -589,7 +558,6 @@ h3 { font-weight: 500; }
     align-self: start;
   }
 
-  /* blog */
   .blog { padding: 56px 0 100px; }
   .blog-list {
     display: grid;
@@ -603,7 +571,6 @@ h3 { font-weight: 500; }
   .blog-card h3 { left: 20px; right: 20px; bottom: 20px; padding: 14px 20px; }
   .cta-box { margin-top: 80px; padding: 56px 24px; }
 
-  /* footer */
   .site-footer { padding: 72px 0 40px; }
   .footer__grid {
     grid-template-columns: 1.3fr 1fr 0.8fr 0.65fr 0.95fr;
@@ -613,12 +580,29 @@ h3 { font-weight: 500; }
   .footer__brand { grid-column: auto; max-width: 340px; }
 }
 
-/* very wide screens keep the design proportions */
 @media (min-width: 1700px) {
   .footer__grid { gap: 40px; }
 }
 
-/* ---------- Small phones ---------- */
+@media (max-width: 1023px) {
+  .course-list__more { justify-content: stretch; padding: 8px 0; }
+  .course-list__more .link-arrow--brand {
+    display: inline-flex;
+    width: 100%;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background: var(--brand);
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+  }
+  .course-list__more .link-arrow--brand .icon { color: currentColor; }
+}
+
 @media (max-width: 420px) {
   .btn-row .btn { flex: 1 1 auto; }
   .course-card img { width: 72px; height: 66px; }

@@ -12,11 +12,10 @@
 </head>
 <body>
 
-<!-- SVG sprite with icons -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 5.5 19.5 12 13 18.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v.4l-10 6.3L2 6.4V6a1 1 0 0 1 1-1zm-1 3.8 10 6.3 10-6.3V18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/></symbol>
     <symbol id="i-mail-o" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 7 8.5 6.5L20.5 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-phone-o" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
@@ -38,12 +37,10 @@
   <div class="topbar">
     <div class="container topbar__inner">
       <a class="topbar__rating" href="#" aria-label="Rated Excellent on Trustpilot">
-        <span>Excellent</span>
-        <img src="img/trustpilot-stars.svg" width="64" height="12" alt="">
-        <img class="topbar__tp" src="img/trustpilot-logo.svg" width="62" height="14" alt="Trustpilot">
+        <img src="img/trustpilot-header.svg" width="252" height="18" alt="Excellent on Trustpilot">
       </a>
       <a class="topbar__phone" href="tel:+441143570350">
-        <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+        <img class="topbar__phone-icon" src="img/header-phone.svg" width="20" height="20" alt="">
         <span>0114 357 0350</span>
       </a>
     </div>
@@ -79,7 +76,6 @@
 <main id="main">
 
   <div class="page-glow">
-    <!-- HERO -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero__inner">
         <div class="hero__text">
@@ -96,7 +92,6 @@
       </div>
     </section>
 
-    <!-- WELCOME -->
     <section class="welcome" id="about" aria-labelledby="welcome-title">
       <div class="container">
         <h2 id="welcome-title" class="h2 text-center">Welcome to Our Consultancy</h2>
@@ -104,7 +99,6 @@
       </div>
     </section>
 
-    <!-- ON-SITE COURSES -->
     <section class="onsite" id="courses" aria-labelledby="onsite-title">
       <div class="container onsite__inner">
         <div class="onsite__text">
@@ -176,7 +170,6 @@
     </section>
   </div>
 
-  <!-- PUBLIC OPEN COURSES -->
   <section class="public" id="public-courses" aria-labelledby="public-title">
     <div class="container public__inner">
       <img class="public__img" src="img/public-courses.jpeg" width="580" height="618" alt="Trainer presenting to a seated audience in a bright conference room" loading="lazy">
@@ -190,7 +183,6 @@
     </div>
   </section>
 
-  <!-- SERVICES -->
   <section class="services" id="services" aria-labelledby="services-title">
     <div class="container">
       <header class="section-head">
@@ -232,7 +224,6 @@
     </div>
   </section>
 
-  <!-- CLIENTS -->
   <section class="clients" id="clients" aria-labelledby="clients-title">
     <div class="container clients__inner">
       <div class="clients__text">
@@ -265,7 +256,6 @@
     </div>
   </section>
 
-  <!-- BLOG -->
   <section class="blog" aria-labelledby="blog-title">
     <div class="container">
       <header class="section-head">
